@@ -1,16 +1,44 @@
-## About Me<br><br>I'm a final-year Engineering student in Statistics and Information Analysis at ESSAI, University of Carthage, Tunisia, focused on **Applied AI, Machine Learning, and Data Science**.<br><br>I build data-driven solutions that connect technical innovation with real-world business problems — from predictive analytics and customer intelligence to Generative AI, RAG systems, and multi-agent architectures.<br><br>I'm particularly interested in projects at the intersection of **AI, business strategy, customer analytics, healthcare, and decision intelligence**.<br><br>Currently exploring how to turn raw data into reliable models, practical AI systems, and measurable business impact.<br><br>*I turn real-world cases into measurable AI.*<br>
+# Youssef Belaid
 
+**Engineering student in Statistics and Data Science at ESSAI (University of Carthage, Tunis), working on biostatistics and AI for health.**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/yousssef-belaid) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:youssef.belaid@essai.ucar.tn) 
+🔎 I am looking for a **final-year internship (PFE, 2027) in biostatistics or AI for health**, in a research lab or a hospital in France.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Belaiiiid&theme=default&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Belaiiiid&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Belaiiiid&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-e)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousssef-belaid) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:youssef.belaid@essai.ucar.tn)
 
----
-[![](https://komarev.com/ghpvc/?username=Belaiiiid&icon=0&color=0)](https://visitcount.itsvg.in)
+## About me
+
+- Final-year engineering student at ESSAI. Main courses: statistical inference, biostatistics, generalized linear models, survival analysis, time series, machine learning and deep learning.
+- I combine classical biostatistics (regression, survival models, calibration, interpretation) with machine learning and language models for medical data.
+- I want to grow as a researcher in this field, from prediction to medical decision-making.
+
+## Selected health projects
+
+| Project | What I did | Tools |
+|---|---|---|
+| [**Diabetes: risk prediction and survival analysis**](https://github.com/Belaiiiid/diabetes-risk-survival) | Diabetes risk in 532 Pima patients: logistic regression vs XGBoost with repeated cross-validation (AUC 0.85 vs 0.83), calibration and SHAP. Time to vision loss in the Diabetic Retinopathy Study (394 eyes): Kaplan-Meier, Cox model with robust errors (laser HR 0.46), Cox vs XGBoost-Cox. | Python, scikit-learn, XGBoost, lifelines, statsmodels |
+| [**Medical visual question answering**](https://github.com/Belaiiiid/Multimodal-ai-for-medicine) | Qwen2-VL-2B fine-tuned with LoRA on the SLAKE dataset (about 7,000 questions): exact match from 11.5 % to 77.0 %, then a check of prediction reliability. | PyTorch, Transformers, PEFT/LoRA |
+| [**Mental-health text classification**](https://github.com/Belaiiiid/mental_health_text_classification_using_nlp) | About 53,000 texts in 7 classes; several models compared, BERT reaches 78.9 % accuracy and 74.9 % macro-F1. | NLTK, scikit-learn, TF-IDF, BERT |
+
+## Other projects
+
+- [**Administral**](https://github.com/Belaiiiid/administral): citizen portal with a RAG assistant and agent back-office (FastAPI, React, Mistral). Bronze prize, Talan SummerCamp.
+- [**IFRS 9 credit-risk suite**](https://github.com/Belaiiiid/IFRS-9-Multi-Agent-App): probability of default from three agents (scorecard, supplier-network contagion, macro stress test).
+- [**SynSurance Copilot**](https://github.com/Belaiiiid/SynSurance-Copilot): multi-agent assistant for insurance claims, with personal-data masking.
+- [**Marketing mix modelling**](https://github.com/Belaiiiid/MMM-and-Channel-Attribution) and [**lead scoring**](https://github.com/Belaiiiid/Customer-Conversion-Prediction-Lead-Scoring): interpretable models for budget allocation and conversion prediction.
+- [**Bank intelligent logging**](https://github.com/Belaiiiid/bank-intelligent-logging): real-time logging and anomaly detection (Isolation Forest, ELK, FastAPI, Angular).
+- [**VIO Shop (4QUBITS)**](https://github.com/Belaiiiid/4QUBITS), [**Mistral chatbot**](https://github.com/Belaiiiid/Mistral-Chatbot), [**Olist analysis**](https://github.com/Belaiiiid/olist).
+
+## Experience
+
+- **Data Scientist, NanoThera** (Aug 2026 – present, remote): machine learning on medicinal-plant data.
+- **AI Engineering intern, Talan Tunisie** (Jul – Aug 2026): Administral, a generative-AI platform for public services (Mistral, RAG, LangGraph, Qdrant). Bronze prize at the Talan SummerCamp.
+- **Security analyst intern, STB Bank** (Jun – Aug 2025): anomaly detection on about 1 GB of bank logs a day (Isolation Forest, Elasticsearch, Kibana, FastAPI).
+
+## Tools
+
+- **Statistics:** R, SAS, Python (statsmodels, lifelines, scikit-learn), SQL
+- **Machine learning:** PyTorch, Transformers, XGBoost, LightGBM, SHAP
+- **Engineering:** FastAPI, PostgreSQL, Docker, Git, Elasticsearch
+
+**Languages:** French (DELF B2), English (TOEIC B2)
